@@ -4,7 +4,8 @@ description: Expose institutional hypocrisy by forcing targets to comply perfect
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.1
+  version: 1.0.3679
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - contradiction-attack
 - escalation
